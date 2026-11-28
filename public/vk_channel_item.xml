@@ -314,30 +314,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>LVGBECEK8TG155135</id>
-    <link>https://toyota-saratov.alexsab.ru/cars/toyota-camry-ix-xv80-china-market-20hyb-cvt-231-hp-sport-plus-underground-2026/</link>
-    <brand>Toyota</brand>
-    <model>Camry, IX (XV80) China Market</model>
-    <year>2026</year>
-    <title>Toyota Camry, IX (XV80) China Market Sport Plus 2026</title>
-    <image_link>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LVGBECEK8TG155135/0/full.webp?v=be02fac4306f</image_link>
-    <price>4990000 RUB</price>
-    <sale_price>4790000 RUB</sale_price>
-    <min_price>4790000 RUB</min_price>
-    <max_price>4990000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Toyota Camry, IX (XV80) China Market, Sport Plus, 2.0hyb CVT (231 л.с.), 2026 г.</description>
-    <exterior_color>Черный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>sedan</body_style>
-    <vin>LVGBECEK8TG155135</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>LVGEU76A7TG061342</id>
     <link>https://toyota-saratov.alexsab.ru/cars/toyota-highlander-iv-xu70-20-at-248-hp-4wd-luxury-wind-chill-pearl-2026/</link>
     <brand>Toyota</brand>

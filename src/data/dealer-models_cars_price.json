@@ -14,7 +14,7 @@
   {
     "brand": "Toyota",
     "model": "Camry",
-    "price": 4790000,
+    "price": 4690000,
     "benefit": 200000
   },
   {
@@ -26,13 +26,13 @@
   {
     "brand": "Toyota",
     "model": "Land Cruiser Prado",
-    "price": 11550000,
+    "price": 11400000,
     "benefit": 400000
   },
   {
     "brand": "Toyota",
     "model": "RAV4",
-    "price": 4490000,
+    "price": 4390000,
     "benefit": 200000
   }
 ]

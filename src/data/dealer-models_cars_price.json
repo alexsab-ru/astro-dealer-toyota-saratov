@@ -13,12 +13,6 @@
   },
   {
     "brand": "Toyota",
-    "model": "Camry",
-    "price": 4690000,
-    "benefit": 200000
-  },
-  {
-    "brand": "Toyota",
     "model": "Highlander",
     "price": 5370000,
     "benefit": 200000

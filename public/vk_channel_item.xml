@@ -8,10 +8,10 @@
     <model>Land Cruiser Prado, 250 Series</model>
     <year>2026</year>
     <title>Toyota Land Cruiser Prado, 250 Series VX-L (без панорамы) 2026</title>
-    <image_link>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTEARCAJ1TK052485/0/full.webp?v=a0c1a2c6db8c</image_link>
+    <image_link>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTEARCAJ1TK052485/0/full.webp?v=7e4e1aa893b5</image_link>
     <price>11520000 RUB</price>
-    <sale_price>11220000 RUB</sale_price>
-    <min_price>11220000 RUB</min_price>
+    <sale_price>11520000 RUB</sale_price>
+    <min_price>11520000 RUB</min_price>
     <max_price>11520000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Toyota Land Cruiser Prado, 250 Series, VX-L (без панорамы), 2.8d AT (204 л.с.) 4WD, 2026 г.</description>
@@ -32,10 +32,10 @@
     <model>Land Cruiser Prado, 250 Series</model>
     <year>2026</year>
     <title>Toyota Land Cruiser Prado, 250 Series VX-L (без панорамы) 2026</title>
-    <image_link>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTEARCAJ4TK056675/0/full.webp?v=1139febe0744</image_link>
+    <image_link>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTEARCAJ4TK056675/0/full.webp?v=accdf4eaa4a6</image_link>
     <price>11590000 RUB</price>
-    <sale_price>11290000 RUB</sale_price>
-    <min_price>11290000 RUB</min_price>
+    <sale_price>11590000 RUB</sale_price>
+    <min_price>11590000 RUB</min_price>
     <max_price>11590000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Toyota Land Cruiser Prado, 250 Series, VX-L (без панорамы), 2.8d AT (204 л.с.) 4WD, 2026 г.</description>
@@ -56,7 +56,7 @@
     <model>RX, V</model>
     <year>2026</year>
     <title>Lexus RX, V F Sport Performance+ 2026</title>
-    <image_link>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJCMBHA202022271/0/full.webp?v=dd3cc21f5e3b</image_link>
+    <image_link>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJCMBHA202022271/0/full.webp?v=e1ec739b394c</image_link>
     <price>13650000 RUB</price>
     <sale_price>13650000 RUB</sale_price>
     <min_price>13650000 RUB</min_price>
@@ -80,7 +80,7 @@
     <model>RX, V</model>
     <year>2026</year>
     <title>Lexus RX, V F Sport Performance+ 2026</title>
-    <image_link>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJCMBHAX02022180/0/full.webp?v=7345cbbff378</image_link>
+    <image_link>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJCMBHAX02022180/0/full.webp?v=415602606c54</image_link>
     <price>13350000 RUB</price>
     <sale_price>13350000 RUB</sale_price>
     <min_price>13350000 RUB</min_price>
@@ -98,37 +98,13 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>JTJCPMJA4T2030969</id>
-    <link>https://toyota-saratov.alexsab.ru/cars/lexus-rx-v-300-20-at-248-hp-4wd-enjoy-iridium-2026/</link>
-    <brand>Lexus</brand>
-    <model>RX, V</model>
-    <year>2026</year>
-    <title>Lexus RX, V Enjoy 2026</title>
-    <image_link>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJCPMJA4T2030969/0/full.webp?v=b3ce764902cd</image_link>
-    <price>7830000 RUB</price>
-    <sale_price>7830000 RUB</sale_price>
-    <min_price>7830000 RUB</min_price>
-    <max_price>7830000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Lexus RX, V, Enjoy, 300 2.0 AT (248 л.с.) 4WD, 2026 г.</description>
-    <exterior_color>Серый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>JTJCPMJA4T2030969</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>JTJCPMJA9T2028103</id>
     <link>https://toyota-saratov.alexsab.ru/cars/lexus-rx-v-300-20-at-248-hp-4wd-enjoy-eminent-white-pearl-2026/</link>
     <brand>Lexus</brand>
     <model>RX, V</model>
     <year>2026</year>
     <title>Lexus RX, V Enjoy 2026</title>
-    <image_link>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJCPMJA9T2028103/0/full.webp?v=993d41b266fc</image_link>
+    <image_link>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJCPMJA9T2028103/0/full.webp?v=b584df2f249e</image_link>
     <price>8390000 RUB</price>
     <sale_price>8390000 RUB</sale_price>
     <min_price>8390000 RUB</min_price>
@@ -152,7 +128,7 @@
     <model>GX, II Рестайлинг 2</model>
     <year>2022</year>
     <title>Lexus GX, II Рестайлинг 2 Executive 5 Sport 2022</title>
-    <image_link>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJJM5FX305323288/0/full.webp?v=89dbcdbaa368</image_link>
+    <image_link>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJJM5FX305323288/0/full.webp?v=7792946e5967</image_link>
     <price>12990000 RUB</price>
     <sale_price>12990000 RUB</sale_price>
     <min_price>12990000 RUB</min_price>
@@ -176,7 +152,7 @@
     <model>Land Cruiser, 300 Series</model>
     <year>2026</year>
     <title>Toyota Land Cruiser, 300 Series 70th Anniversary 2026</title>
-    <image_link>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTMAA7BJ0T4148579/0/full.webp?v=ec60d6e6e65d</image_link>
+    <image_link>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTMAA7BJ0T4148579/0/full.webp?v=5b432f2465e4</image_link>
     <price>15990000 RUB</price>
     <sale_price>15590000 RUB</sale_price>
     <min_price>15590000 RUB</min_price>
@@ -200,11 +176,11 @@
     <model>RAV4, VI (XA60)</model>
     <year>2026</year>
     <title>Toyota RAV4, VI (XA60) Luxury 2026</title>
-    <image_link>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF0T3011986/0/full.webp?v=bf1ed033e0e7</image_link>
-    <price>4380000 RUB</price>
-    <sale_price>4180000 RUB</sale_price>
-    <min_price>4180000 RUB</min_price>
-    <max_price>4380000 RUB</max_price>
+    <image_link>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF0T3011986/0/full.webp?v=67c1a3e09d42</image_link>
+    <price>4530000 RUB</price>
+    <sale_price>4530000 RUB</sale_price>
+    <min_price>4530000 RUB</min_price>
+    <max_price>4530000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Toyota RAV4, VI (XA60), Luxury, 2.0 CVT (171 л.с.) 4WD, 2026 г.</description>
     <exterior_color>Белый</exterior_color>
@@ -224,10 +200,10 @@
     <model>RAV4, VI (XA60)</model>
     <year>2026</year>
     <title>Toyota RAV4, VI (XA60) Luxury 2026</title>
-    <image_link>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF2T3010175/0/full.webp?v=02d1b5598ebf</image_link>
+    <image_link>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF2T3010175/0/full.webp?v=132d8ad0017f</image_link>
     <price>4380000 RUB</price>
-    <sale_price>4180000 RUB</sale_price>
-    <min_price>4180000 RUB</min_price>
+    <sale_price>4380000 RUB</sale_price>
+    <min_price>4380000 RUB</min_price>
     <max_price>4380000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Toyota RAV4, VI (XA60), Luxury, 2.0 CVT (171 л.с.) 4WD, 2026 г.</description>
@@ -248,10 +224,10 @@
     <model>RAV4, VI (XA60)</model>
     <year>2026</year>
     <title>Toyota RAV4, VI (XA60) Luxury 2026</title>
-    <image_link>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF2T3010175/0/full.webp?v=02d1b5598ebf</image_link>
+    <image_link>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF2T3010175/0/full.webp?v=132d8ad0017f</image_link>
     <price>4530000 RUB</price>
-    <sale_price>4330000 RUB</sale_price>
-    <min_price>4330000 RUB</min_price>
+    <sale_price>4530000 RUB</sale_price>
+    <min_price>4530000 RUB</min_price>
     <max_price>4530000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Toyota RAV4, VI (XA60), Luxury, 2.0 CVT (171 л.с.) 4WD, 2026 г.</description>
@@ -272,10 +248,10 @@
     <model>RAV4, VI (XA60)</model>
     <year>2026</year>
     <title>Toyota RAV4, VI (XA60) Luxury 2026</title>
-    <image_link>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF2T3010175/0/full.webp?v=02d1b5598ebf</image_link>
+    <image_link>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF2T3010175/0/full.webp?v=132d8ad0017f</image_link>
     <price>4530000 RUB</price>
-    <sale_price>4330000 RUB</sale_price>
-    <min_price>4330000 RUB</min_price>
+    <sale_price>4530000 RUB</sale_price>
+    <min_price>4530000 RUB</min_price>
     <max_price>4530000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Toyota RAV4, VI (XA60), Luxury, 2.0 CVT (171 л.с.) 4WD, 2026 г.</description>
@@ -296,7 +272,7 @@
     <model>Highlander, IV (XU70)</model>
     <year>2026</year>
     <title>Toyota Highlander, IV (XU70) Luxury 2026</title>
-    <image_link>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LVGEU76A7TG061342/0/full.webp?v=0e1958b973e0</image_link>
+    <image_link>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LVGEU76A7TG061342/0/full.webp?v=278d56fb3584</image_link>
     <price>5570000 RUB</price>
     <sale_price>5370000 RUB</sale_price>
     <min_price>5370000 RUB</min_price>

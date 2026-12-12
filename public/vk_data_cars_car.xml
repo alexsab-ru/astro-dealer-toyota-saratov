@@ -325,6 +325,8 @@
       <images>
         <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF4T3018682/0/full.webp?v=16a6719b0f65</image>
         <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF4T3018682/1/full.webp?v=162e6d79c88d</image>
+        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF4T3018682/2/full.webp?v=ff0feae58da7</image>
+        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF4T3018682/3/full.webp?v=5b2fba728837</image>
       </images>
     </car>
     <car>
@@ -346,27 +348,8 @@
       <images>
         <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBFXT3017004/0/full.webp?v=7d16e54db757</image>
         <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBFXT3017004/1/full.webp?v=8a9bad17f74c</image>
-      </images>
-    </car>
-    <car>
-      <unique_id>LVGEU76A2TG065119</unique_id>
-      <url>https://toyota-saratov.alexsab.ru/cars/toyota-highlander-iv-xu70-20-at-248-hp-4wd-luxury-wind-chill-pearl-2026/</url>
-      <mark_id>Toyota</mark_id>
-      <folder_id>Highlander, IV (XU70)</folder_id>
-      <year>2026</year>
-      <vin>LVGEU76A2TG065119</vin>
-      <price>5680000</price>
-      <sale_price>5480000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>200000</max_benefit>
-      <color>белый</color>
-      <availability>В наличии</availability>
-      <body_type>Внедорожник</body_type>
-      <description>Автомобиль Toyota Highlander, IV (XU70), Luxury, 2.0 AT (248 л.с.) 4WD, 2026 г., белый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LVGEU76A2TG065119/0/full.webp?v=3d306b5c4591</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LVGEU76A2TG065119/1/full.webp?v=8125fb66fbbf</image>
+        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBFXT3017004/2/full.webp?v=aa2936cd5d8e</image>
+        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBFXT3017004/3/full.webp?v=8c6d708d1709</image>
       </images>
     </car>
     <car>

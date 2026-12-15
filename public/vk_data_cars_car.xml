@@ -307,33 +307,6 @@
       </images>
     </car>
     <car>
-      <unique_id>LFMJBFBF4T3018682</unique_id>
-      <url>https://toyota-saratov.alexsab.ru/cars/toyota-rav4-vi-xa60-20-cvt-171-hp-4wd-luxury-black-2026/</url>
-      <mark_id>Toyota</mark_id>
-      <folder_id>RAV4, VI (XA60)</folder_id>
-      <year>2026</year>
-      <vin>LFMJBFBF4T3018682</vin>
-      <price>4400000</price>
-      <sale_price>4400000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>0</max_benefit>
-      <color>черный</color>
-      <availability>В наличии</availability>
-      <body_type>Внедорожник</body_type>
-      <description>Автомобиль Toyota RAV4, VI (XA60), Luxury, 2.0 CVT (171 л.с.) 4WD, 2026 г., черный</description>
-      <images>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF4T3018682/0/full.webp?v=16a6719b0f65</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF4T3018682/1/full.webp?v=162e6d79c88d</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF4T3018682/2/full.webp?v=ff0feae58da7</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF4T3018682/3/full.webp?v=5b2fba728837</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF4T3018682/4/full.webp?v=3c4946bc30e0</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF4T3018682/5/full.webp?v=2f8b10f36f4c</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF4T3018682/6/full.webp?v=7bc24b7ec210</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF4T3018682/7/full.webp?v=5b8eabe1cc0c</image>
-      </images>
-    </car>
-    <car>
       <unique_id>LFMJBFBFXT3017004</unique_id>
       <url>https://toyota-saratov.alexsab.ru/cars/toyota-rav4-vi-xa60-20-cvt-171-hp-4wd-luxury-white-2026/</url>
       <mark_id>Toyota</mark_id>
@@ -358,6 +331,8 @@
         <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBFXT3017004/5/full.webp?v=93b79bc9ea6b</image>
         <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBFXT3017004/6/full.webp?v=a3591707d697</image>
         <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBFXT3017004/7/full.webp?v=62d24679fabc</image>
+        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBFXT3017004/8/full.webp?v=faf2e9bbeaf6</image>
+        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBFXT3017004/9/full.webp?v=28d144084282</image>
       </images>
     </car>
     <car>

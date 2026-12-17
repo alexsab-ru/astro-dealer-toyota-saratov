@@ -152,45 +152,6 @@
       </images>
     </car>
     <car>
-      <unique_id>JTJJM5FX305323288</unique_id>
-      <url>https://toyota-saratov.alexsab.ru/cars/lexus-gx-ii-facelift-2-460-46-at-296-hp-4wd-executive-5-sport-gray-2022/</url>
-      <mark_id>Lexus</mark_id>
-      <folder_id>GX, II Рестайлинг 2</folder_id>
-      <year>2022</year>
-      <vin>JTJJM5FX305323288</vin>
-      <price>12990000</price>
-      <sale_price>12990000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>0</max_benefit>
-      <color>серый</color>
-      <availability>В наличии</availability>
-      <body_type>Внедорожник</body_type>
-      <description>Автомобиль Lexus GX, II Рестайлинг 2, Executive 5 Sport, 460 4.6 AT (296 л.с.) 4WD, 2022 г., серый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJJM5FX305323288/0/full.webp?v=7792946e5967</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJJM5FX305323288/1/full.webp?v=020509240cfe</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJJM5FX305323288/2/full.webp?v=350877fb36c1</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJJM5FX305323288/3/full.webp?v=eadbbe55832a</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJJM5FX305323288/4/full.webp?v=5b4faa6e9ed9</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJJM5FX305323288/5/full.webp?v=a150702a83de</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJJM5FX305323288/6/full.webp?v=e3fefbead610</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJJM5FX305323288/7/full.webp?v=ce2c0da57704</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJJM5FX305323288/8/full.webp?v=833ab4afd8fa</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJJM5FX305323288/9/full.webp?v=da62c602965f</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJJM5FX305323288/10/full.webp?v=bb59f0bfb990</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJJM5FX305323288/11/full.webp?v=cfe99311a122</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJJM5FX305323288/12/full.webp?v=fc8aaf3ae7cc</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJJM5FX305323288/13/full.webp?v=a6de96115720</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJJM5FX305323288/14/full.webp?v=4095e1ea6ffa</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJJM5FX305323288/15/full.webp?v=4b97299a6840</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJJM5FX305323288/16/full.webp?v=c92574e439f8</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJJM5FX305323288/17/full.webp?v=0268f4438cc7</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJJM5FX305323288/18/full.webp?v=d94285fefde5</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJJM5FX305323288/19/full.webp?v=5e7b137ac0c7</image>
-      </images>
-    </car>
-    <car>
       <unique_id>JTMAA7BJ0T4148579</unique_id>
       <url>https://toyota-saratov.alexsab.ru/cars/toyota-land-cruiser-300-series-34d-at-299-hp-4wd-70th-anniversary-black-2026/</url>
       <mark_id>Toyota</mark_id>
@@ -337,6 +298,8 @@
         <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBFXT3017004/11/full.webp?v=203f7f8eaf1f</image>
         <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBFXT3017004/12/full.webp?v=6364ef44176d</image>
         <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBFXT3017004/13/full.webp?v=7b594027392d</image>
+        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBFXT3017004/14/full.webp?v=2b9dba07e497</image>
+        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBFXT3017004/15/full.webp?v=8b88bbf285da</image>
       </images>
     </car>
     <car>

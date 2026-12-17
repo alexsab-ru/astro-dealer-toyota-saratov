@@ -98,30 +98,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>JTJJM5FX305323288</id>
-    <link>https://toyota-saratov.alexsab.ru/cars/lexus-gx-ii-facelift-2-460-46-at-296-hp-4wd-executive-5-sport-gray-2022/</link>
-    <brand>Lexus</brand>
-    <model>GX, II Рестайлинг 2</model>
-    <year>2022</year>
-    <title>Lexus GX, II Рестайлинг 2 Executive 5 Sport 2022</title>
-    <image_link>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJJM5FX305323288/0/full.webp?v=7792946e5967</image_link>
-    <price>12990000 RUB</price>
-    <sale_price>12990000 RUB</sale_price>
-    <min_price>12990000 RUB</min_price>
-    <max_price>12990000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Lexus GX, II Рестайлинг 2, Executive 5 Sport, 460 4.6 AT (296 л.с.) 4WD, 2022 г.</description>
-    <exterior_color>Серый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>JTJJM5FX305323288</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>JTMAA7BJ0T4148579</id>
     <link>https://toyota-saratov.alexsab.ru/cars/toyota-land-cruiser-300-series-34d-at-299-hp-4wd-70th-anniversary-black-2026/</link>
     <brand>Toyota</brand>

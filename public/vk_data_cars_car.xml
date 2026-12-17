@@ -268,6 +268,35 @@
       </images>
     </car>
     <car>
+      <unique_id>LFMJBFBF4T3018682</unique_id>
+      <url>https://toyota-saratov.alexsab.ru/cars/toyota-rav4-vi-xa60-20-cvt-171-hp-4wd-luxury-black-2026/</url>
+      <mark_id>Toyota</mark_id>
+      <folder_id>RAV4, VI (XA60)</folder_id>
+      <year>2026</year>
+      <vin>LFMJBFBF4T3018682</vin>
+      <price>4400000</price>
+      <sale_price>4400000</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>0</max_benefit>
+      <color>черный</color>
+      <availability>В наличии</availability>
+      <body_type>Внедорожник</body_type>
+      <description>Автомобиль Toyota RAV4, VI (XA60), Luxury, 2.0 CVT (171 л.с.) 4WD, 2026 г., черный</description>
+      <images>
+        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF4T3018682/0/full.webp?v=16a6719b0f65</image>
+        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF4T3018682/1/full.webp?v=162e6d79c88d</image>
+        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF4T3018682/2/full.webp?v=ff0feae58da7</image>
+        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF4T3018682/3/full.webp?v=5b2fba728837</image>
+        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF4T3018682/4/full.webp?v=3c4946bc30e0</image>
+        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF4T3018682/5/full.webp?v=2f8b10f36f4c</image>
+        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF4T3018682/6/full.webp?v=7bc24b7ec210</image>
+        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF4T3018682/7/full.webp?v=5b8eabe1cc0c</image>
+        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF4T3018682/8/full.webp?v=b36b67c54c1f</image>
+        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF4T3018682/9/full.webp?v=f95e0003806b</image>
+      </images>
+    </car>
+    <car>
       <unique_id>LFMJBFBFXT3017004</unique_id>
       <url>https://toyota-saratov.alexsab.ru/cars/toyota-rav4-vi-xa60-20-cvt-171-hp-4wd-luxury-white-2026/</url>
       <mark_id>Toyota</mark_id>
@@ -300,6 +329,8 @@
         <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBFXT3017004/13/full.webp?v=7b594027392d</image>
         <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBFXT3017004/14/full.webp?v=2b9dba07e497</image>
         <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBFXT3017004/15/full.webp?v=8b88bbf285da</image>
+        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBFXT3017004/16/full.webp?v=8ad80e097c20</image>
+        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBFXT3017004/17/full.webp?v=fcfcee0764b3</image>
       </images>
     </car>
     <car>

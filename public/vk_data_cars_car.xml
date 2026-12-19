@@ -268,44 +268,6 @@
       </images>
     </car>
     <car>
-      <unique_id>LFMJBFBF4T3018682</unique_id>
-      <url>https://toyota-saratov.alexsab.ru/cars/toyota-rav4-vi-xa60-20-cvt-171-hp-4wd-luxury-black-2026/</url>
-      <mark_id>Toyota</mark_id>
-      <folder_id>RAV4, VI (XA60)</folder_id>
-      <year>2026</year>
-      <vin>LFMJBFBF4T3018682</vin>
-      <price>4400000</price>
-      <sale_price>4400000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>0</max_benefit>
-      <color>черный</color>
-      <availability>В наличии</availability>
-      <body_type>Внедорожник</body_type>
-      <description>Автомобиль Toyota RAV4, VI (XA60), Luxury, 2.0 CVT (171 л.с.) 4WD, 2026 г., черный</description>
-      <images>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF4T3018682/0/full.webp?v=16a6719b0f65</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF4T3018682/1/full.webp?v=162e6d79c88d</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF4T3018682/2/full.webp?v=ff0feae58da7</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF4T3018682/3/full.webp?v=5b2fba728837</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF4T3018682/4/full.webp?v=3c4946bc30e0</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF4T3018682/5/full.webp?v=2f8b10f36f4c</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF4T3018682/6/full.webp?v=7bc24b7ec210</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF4T3018682/7/full.webp?v=5b8eabe1cc0c</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF4T3018682/8/full.webp?v=b36b67c54c1f</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF4T3018682/9/full.webp?v=f95e0003806b</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF4T3018682/10/full.webp?v=18eac0a3b90b</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF4T3018682/11/full.webp?v=1bbe8dde51e7</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF4T3018682/12/full.webp?v=9c02d18c403b</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF4T3018682/13/full.webp?v=5f550b1eb013</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF4T3018682/14/full.webp?v=b0e90dfe7f04</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF4T3018682/15/full.webp?v=bb9d18a7c664</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF4T3018682/16/full.webp?v=5e4f08f7569b</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF4T3018682/17/full.webp?v=8ff73f33738c</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF4T3018682/18/full.webp?v=2f64e2b8ed8f</image>
-      </images>
-    </car>
-    <car>
       <unique_id>LFMJBFBFXT3017004</unique_id>
       <url>https://toyota-saratov.alexsab.ru/cars/toyota-rav4-vi-xa60-20-cvt-171-hp-4wd-luxury-white-2026/</url>
       <mark_id>Toyota</mark_id>
@@ -342,44 +304,6 @@
         <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBFXT3017004/17/full.webp?v=fcfcee0764b3</image>
         <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBFXT3017004/18/full.webp?v=a2796c69b4d8</image>
         <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBFXT3017004/19/full.webp?v=04b3d969db91</image>
-      </images>
-    </car>
-    <car>
-      <unique_id>LVGEU76A7TG061342</unique_id>
-      <url>https://toyota-saratov.alexsab.ru/cars/toyota-highlander-iv-xu70-20-at-248-hp-4wd-luxury-wind-chill-pearl-2026/</url>
-      <mark_id>Toyota</mark_id>
-      <folder_id>Highlander, IV (XU70)</folder_id>
-      <year>2026</year>
-      <vin>LVGEU76A7TG061342</vin>
-      <price>5570000</price>
-      <sale_price>5370000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>200000</max_benefit>
-      <color>белый</color>
-      <availability>В наличии</availability>
-      <body_type>Внедорожник</body_type>
-      <description>Автомобиль Toyota Highlander, IV (XU70), Luxury, 2.0 AT (248 л.с.) 4WD, 2026 г., белый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LVGEU76A7TG061342/0/full.webp?v=278d56fb3584</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LVGEU76A7TG061342/1/full.webp?v=356cd6b580bf</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LVGEU76A7TG061342/2/full.webp?v=cf53079bf064</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LVGEU76A7TG061342/3/full.webp?v=4bd1aeb5eb73</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LVGEU76A7TG061342/4/full.webp?v=4db96da6b719</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LVGEU76A7TG061342/5/full.webp?v=67467c093c59</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LVGEU76A7TG061342/6/full.webp?v=bf40eb51a1a9</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LVGEU76A7TG061342/7/full.webp?v=889ad1a295eb</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LVGEU76A7TG061342/8/full.webp?v=2abc01518c79</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LVGEU76A7TG061342/9/full.webp?v=658a12c6381a</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LVGEU76A7TG061342/10/full.webp?v=baff58545d71</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LVGEU76A7TG061342/11/full.webp?v=4c1c2ea3c1f7</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LVGEU76A7TG061342/12/full.webp?v=fcd4ee67725b</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LVGEU76A7TG061342/13/full.webp?v=08cca858f02c</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LVGEU76A7TG061342/14/full.webp?v=1cbd61ba1f7d</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LVGEU76A7TG061342/15/full.webp?v=25aab98c3b33</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LVGEU76A7TG061342/16/full.webp?v=834c9f1b2932</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LVGEU76A7TG061342/17/full.webp?v=c38845af8de7</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LVGEU76A7TG061342/18/full.webp?v=ca7e3129441c</image>
       </images>
     </car>
   </cars>

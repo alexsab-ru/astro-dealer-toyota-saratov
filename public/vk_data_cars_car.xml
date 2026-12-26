@@ -117,41 +117,6 @@
       </images>
     </car>
     <car>
-      <unique_id>JTJCPMJA9T2028103</unique_id>
-      <url>https://toyota-saratov.alexsab.ru/cars/lexus-rx-v-300-20-at-248-hp-4wd-enjoy-eminent-white-pearl-2026/</url>
-      <mark_id>Lexus</mark_id>
-      <folder_id>RX, V</folder_id>
-      <year>2026</year>
-      <vin>JTJCPMJA9T2028103</vin>
-      <price>7850000</price>
-      <sale_price>7850000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>0</max_benefit>
-      <color>белый</color>
-      <availability>В наличии</availability>
-      <body_type>Внедорожник</body_type>
-      <description>Автомобиль Lexus RX, V, Enjoy, 300 2.0 AT (248 л.с.) 4WD, 2026 г., белый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJCPMJA9T2028103/0/full.webp?v=b584df2f249e</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJCPMJA9T2028103/1/full.webp?v=5f5dd122dc63</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJCPMJA9T2028103/2/full.webp?v=5a6f6efe7a2f</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJCPMJA9T2028103/3/full.webp?v=9e5c6684a56a</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJCPMJA9T2028103/4/full.webp?v=69b490462041</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJCPMJA9T2028103/5/full.webp?v=bcef9c18a683</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJCPMJA9T2028103/6/full.webp?v=4de647b1dffe</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJCPMJA9T2028103/7/full.webp?v=75daed2b2af3</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJCPMJA9T2028103/8/full.webp?v=92dfd8a725af</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJCPMJA9T2028103/9/full.webp?v=be0c822c9f6b</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJCPMJA9T2028103/10/full.webp?v=49a4b131716e</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJCPMJA9T2028103/11/full.webp?v=7eb3c2e3d78f</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJCPMJA9T2028103/12/full.webp?v=bde37992fc16</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJCPMJA9T2028103/13/full.webp?v=c2ef25c38fcc</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJCPMJA9T2028103/14/full.webp?v=7ed31425b6af</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/JTJCPMJA9T2028103/15/full.webp?v=7a10397a0cf9</image>
-      </images>
-    </car>
-    <car>
       <unique_id>JTMAA7BJ0T4148579</unique_id>
       <url>https://toyota-saratov.alexsab.ru/cars/toyota-land-cruiser-300-series-34d-at-299-hp-4wd-70th-anniversary-black-2026/</url>
       <mark_id>Toyota</mark_id>
@@ -225,46 +190,6 @@
         <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF0T3011986/15/full.webp?v=597c41e13570</image>
         <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF0T3011986/16/full.webp?v=2234e30aa48f</image>
         <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF0T3011986/17/full.webp?v=4e13466a0b82</image>
-      </images>
-    </car>
-    <car>
-      <unique_id>LFMJBFBF2T3010175</unique_id>
-      <url>https://toyota-saratov.alexsab.ru/cars/toyota-rav4-vi-xa60-20-cvt-171-hp-4wd-luxury-white-2026/</url>
-      <mark_id>Toyota</mark_id>
-      <folder_id>RAV4, VI (XA60)</folder_id>
-      <year>2026</year>
-      <vin>LFMJBFBF2T3010175</vin>
-      <price>4380000</price>
-      <sale_price>4380000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>0</max_benefit>
-      <color>белый</color>
-      <availability>В наличии</availability>
-      <body_type>Внедорожник</body_type>
-      <description>Автомобиль Toyota RAV4, VI (XA60), Luxury, 2.0 CVT (171 л.с.) 4WD, 2026 г., белый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF2T3010175/0/full.webp?v=132d8ad0017f</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF2T3010175/1/full.webp?v=a8b3e11dfdf8</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF2T3010175/2/full.webp?v=61e96a7475b1</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF2T3010175/3/full.webp?v=902c1c3ab610</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF2T3010175/4/full.webp?v=e316039bfafe</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF2T3010175/5/full.webp?v=45070c6b11d3</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF2T3010175/6/full.webp?v=1733c41f8021</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF2T3010175/7/full.webp?v=582b7d4bdb33</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF2T3010175/8/full.webp?v=f3153d59a00d</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF2T3010175/9/full.webp?v=288de88169a8</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF2T3010175/10/full.webp?v=c59dadf84900</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF2T3010175/11/full.webp?v=747b50fd45a8</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF2T3010175/12/full.webp?v=ea4b2ff91cb5</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF2T3010175/13/full.webp?v=0fc9223645d9</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF2T3010175/14/full.webp?v=37899d386b61</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF2T3010175/15/full.webp?v=53466a0ef41a</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF2T3010175/16/full.webp?v=41e80f9b3129</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF2T3010175/17/full.webp?v=e7f622fa55f6</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF2T3010175/18/full.webp?v=44fe061d1681</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF2T3010175/19/full.webp?v=867468f04373</image>
-        <image>https://img.upspace.ru/cars/toyota-saratov.alexsab.ru/new/LFMJBFBF2T3010175/20/full.webp?v=fe659a31ad47</image>
       </images>
     </car>
   </cars>
